@@ -19,5 +19,6 @@ export const SITE = {
     { label: 'Nuclear Opposition', href: 'https://evgenykon.github.io/nukeopp/' },
     { label: 'Astronomy Alert Notificator', href: 'https://evgenykon.github.io/alert-data-to-sound-mapping/' },
     { label: 'Escape Map Game', href: 'https://evgenykon.github.io/escape-map-game/' },
+    { label: 'Global Delivery (globe cannon)', href: 'https://evgenykon.github.io/globe-cannon/' },
   ],
 };
