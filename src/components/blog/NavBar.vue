@@ -6,7 +6,6 @@
       </b-navbar-item>
     </template>
     <template #start>
-      <g-link to="/experience/" class="navbar-item">My experience 👨‍💻</g-link>
       <b-navbar-dropdown label="Pet Projects 👾">
         <b-navbar-item href="https://evgenykon.github.io/effus-ui/">
           Effus UI
@@ -31,6 +30,12 @@
         </b-navbar-item>
         <b-navbar-item href="https://evgenykon.github.io/globe-cannon/">
           Global Delivery (globe cannon)
+        </b-navbar-item>
+        <b-navbar-item href="https://evgenykon.github.io/self-testing/">
+          Self Testing
+        </b-navbar-item>
+        <b-navbar-item href="https://evgenykon.github.io/flat-earth/">
+          Flat Earth: discussion link
         </b-navbar-item>
       </b-navbar-dropdown>
     </template>
